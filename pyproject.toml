@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "calculatessqft"
+version = "1.0.0"
+description = "Square footage math for Python: parse feet-and-inches like 12' 6\", room areas, unit conversions and material counts."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "CalculatesSqft", email = "calculatesqft@gmail.com" }]
+keywords = ["square footage", "area", "calculator", "feet and inches", "unit conversion", "flooring", "real estate"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://calculatessqft.com/"
+Documentation = "https://calculatessqft.com/methodology/"
+Source = "https://github.com/Mustafa77-7/calculatessqft-python"
+Issues = "https://github.com/Mustafa77-7/calculatessqft-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/calculatessqft"]
